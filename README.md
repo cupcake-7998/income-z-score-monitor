@@ -2,6 +2,10 @@
 
 Screen numeric values for unusually large deviations from their mean.
 
+## Live Streamlit app
+
+[Open Income Z-Score Monitor](https://income-z-score-monitor-tpqbcrnhg8ovywk42pgrma.streamlit.app/)
+
 ## Overview
 
 A Z-score expresses a value in standard-deviation units. The adjustable threshold supports exploratory screening across numeric columns.
